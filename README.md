@@ -119,7 +119,7 @@ These filters allow the dashboard to be **fully interactive and user-driven**.
 
 ## 📷 Dashboard Preview
 
-![Swiggy Sales Dashboard](dashboard_preview1.png)
+![Swiggy Sales Dashboard](Images/dashboard_preview1.png)
 
 ---
 
